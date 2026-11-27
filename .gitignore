@@ -1,0 +1,20 @@
+#ARQUIVOS COMPILADOS JAVA
+*.class
+bin/
+#ARQUIVOS TEMPORARIOS
+*.tmp
+*.log
+#CONFI LOCAL
+.metadata/
+.settings/
+#CONFI OUTROS
+.idea/
+.vscode
+#ARQUIVOS SISTEMA
+.DS_STORE
+Thumbs.db
+
+#ARQUIVO DE CREDENCIAIS
+.env
+.env.*
+*.properties.local
